@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cursos nivel </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/inicio.css">
+</head>
+<body>
+
+
+  <header class="navbar">
+    <nav class="container">
+      <div class="logo"><strong>Inicio</strong></div>
+      <ul class="nav-links">
+        <li id="cursoLink"><a href="/html /curso.html">Cursos</a></li>
+        <li id="registroLink"><a href="/html /registro.html">Registro</a></li>
+        <li id="loginLink"><a href="/ProyectoSecundarias/public/HTML/login.html">Iniciar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-full">
+    <div class="overlay"></div>
+    <div class="hero-content">
+      <h1>Aprende a tu ritmo,<br>con contenido hecho para ti.</h1>
+      <p>Explora cursos y aprende con la ayuda de la tecnología.</p>
+
+      <p id="bienvenidaUsuario"></p>
+
+      <button id="registerBtn">Regístrate gratis</button>
+      <a href="/html /registro.html"></a>
+    </div>
+    <div class="hero-gradient"></div>
+  </section>
+
+  <section class="container my-5">
+    <div class="row">
+      <div class="col-12">
+        <h2>Sobre Nosotros</h2>
+        <hr>
+      </div>
+    </div>
+    <div class="row mt-4">
+      <div class="col-12">
+        <p class="fs-4 text-muted">
+          "Tu tiempo frente a la pantalla puede llevarte más lejos de lo que imaginas. Aprende nuevas habilidades y construye el futuro que sueñas, sin salir de casa."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="beneficios-grid" class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 pb-5">
+        <div class="col">
+          <div class="card h-100 text-center">
+            <img src="https://images.pexels.com/photos/4145190/pexels-photo-4145190.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top card-img-top-custom" alt="Aprendizaje en línea">
+            <div class="card-body">
+              <h5 class="card-title">Aprende a Tu Ritmo</h5>
+              <p class="card-text">Accede a los cursos 24/7 y avanza según tu disponibilidad.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 text-center">
+            <img src="https://images.pexels.com/photos/2280571/pexels-photo-2280571.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top card-img-top-custom" alt="Cursos de Biología">
+            <div class="card-body">
+              <h5 class="card-title">Información Actualizada</h5>
+              <p class="card-text">Cursos de Biología con materiales dinámicos y al día.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 text-center">
+            <img src="https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top card-img-top-custom" alt="Plataforma Confiable">
+            <div class="card-body">
+              <h5 class="card-title">100% Confiable</h5>
+              <p class="card-text">Tu información está segura. Céntrate solo en aprender.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100 text-center">
+            <img src="https://images.pexels.com/photos/5905497/pexels-photo-5905497.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" class="card-img-top card-img-top-custom" alt="Precios Accesibles">
+            <div class="card-body">
+              <h5 class="card-title">Precios Accesibles</h5>
+              <p class="card-text">Invierte en tu futuro con cursos a precios que puedes permitirte.</p>
+            </div>
+          </div>
+        </div>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const nombreUsuario = localStorage.getItem("usuarioNombre");
+
+      if (nombreUsuario) {
+        // Mostrar mensaje de bienvenida
+        const bienvenida = document.getElementById("bienvenidaUsuario");
+        if (bienvenida) {
+          bienvenida.textContent = `¡Bienvenido/a, ${nombreUsuario}!`;
+        }
+
+        // Ocultar botón "Regístrate gratis"
+        const registerBtn = document.getElementById("registerBtn");
+        if (registerBtn) {
+          registerBtn.style.display = "none";
+        }
+
+        // Reemplazar "Iniciar sesión" con el nombre del usuario
+        const loginLink = document.getElementById("loginLink");
+        if (loginLink) {
+          loginLink.innerHTML = `<a href="/ProyectoSecundarias/public/HTML/perfil.html" class="usuario-nombre">${nombreUsuario}</a>`;
+        }
+
+        // Ocultar "Registro"
+        const registroLink = document.getElementById("registroLink");
+        if (registroLink) {
+          registroLink.style.display = "none";
+        }
+      }
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="/js/inicio.js"></script>
+
+  <footer class="bg-dark text-white p-4 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-6 mb-3 mb-md-0 text-center text-md-start">
+          <h5>Ubicación</h5>
+          <p>Tecnológico Nacional de México Campus Misantla</p>
+          <p>Km. 1.8, Carretera a la desviación, Tecnológico, 93821 Misantla, Ver.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <h5>Redes Sociales</h5>
+          <a href="https://www.facebook.com/tecnm.campus.misantla" target="_blank" class="text-white me-3">
+            <i class="bi bi-facebook fs-3"></i>
+          </a>
+          <a href="https://www.instagram.com/tecnm_campus_misantla/" target="_blank" class="text-white">
+            <i class="bi bi-instagram fs-3"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

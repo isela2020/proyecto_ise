@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+/* Colores de la paleta (aproximados a la imagen):
+   - Verde Claro: #9CCC3B
+   - Verde Medio: #5F8356 (con texto "IN COLOR BALANCE" sobre él)
+   - Verde Grisáceo: #9BB8AF
+   - Beige: #E1CBA7
+   - Naranja Oscuro: #CA752B
+*/
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.background {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* Usamos el verde claro de la paleta como base para el fondo,
+     o si prefieres algo más sutil, puedes dejar el rgba oscuro.
+     Para este ejemplo, he mantenido el overlay oscuro y sugerido el fondo con el verde claro. */
+  background-color: #9CCC3B; /* Verde claro como color de fondo principal */
+}
+
+.background::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  /* Puedes ajustar la opacidad si quieres que el verde de fondo se vea más o menos */
+  background: rgba(50, 30, 70, 0.6); /* Mantiene un overlay oscuro, pero podrías usar un color de la paleta */
+  z-index: 0;
+}
+
+.register-card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.95); /* Fondo blanco semitransparente para la tarjeta */
+  border-radius: 15px;
+  padding: 25px 20px;
+  width: 320px;
+  z-index: 1;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.register-card h2 {
+  color: #5F8356; /* Verde Medio de la paleta para el título */
+  margin-bottom: 18px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4rem;
+}
+
+.input-group {
+  margin-bottom: 12px;
+}
+
+.input-group input,
+.input-group select {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #9BB8AF; /* Verde Grisáceo para el borde de los inputs */
+  background: #f9f9f9; /* Un blanco suave para el fondo del input */
+  font-size: 0.9rem;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #5F8356; /* Verde Medio al enfocar el input */
+  background: #fff;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  flex: 1 1 30%;
+  padding: 8px;
+  font-size: 0.85rem;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white; /* Color de texto blanco para los botones */
+}
+
+.btn-register {
+  background-color: #5F8356; /* Verde Medio para el botón de Registrar */
+}
+.btn-register:hover {
+  background-color: #9CCC3B; /* Verde Claro al pasar el ratón */
+  color: #333; /* Podrías cambiar el color del texto si el fondo claro lo necesita */
+}
+
+.btn-login {
+  background-color: #CA752B; /* Naranja Oscuro para el botón de Inicio de sesión */
+}
+.btn-login:hover {
+  background-color: #E1CBA7; /* Beige al pasar el ratón */
+  color: #333; /* Podrías cambiar el color del texto si el fondo claro lo necesita */
+}
+
+.btn-cancel {
+  background-color: #9BB8AF; /* Verde Grisáceo para el botón de Cancelar */
+}
+.btn-cancel:hover {
+  background-color: #6C8B7B; /* Un tono un poco más oscuro del verde grisáceo para el hover */
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  width: 320px;
+  max-width: 90%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  position: relative;
+}
+
+.modal-content p {
+  font-size: 0.95rem;
+  color: #333;
+  margin-top: 5px;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #888;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-button:hover {
+  color: #000;
+}

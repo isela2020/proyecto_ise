@@ -1,0 +1,275 @@
+/* Paleta de Colores Aplicada:
+   1. Verde Brillante/Lima: #9CCC3B
+   2. Verde Medio/Musgo (Títulos, Textos principales): #5F8356
+   3. Verde Grisáceo/Pálido (Fondo sutil, bordes): #9BB8AF
+   4. Beige/Arena (Fondo secundario, hover de botón): #E1CBA7
+   5. Naranja/Ocre (Botón de acción, hover de enlace): #CA752B
+*/
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: white; 
+}
+
+/* Navbar */
+.navbar {
+  background-color: transparent; 
+  box-shadow: none; 
+  position: absolute; 
+  top: 0;
+  left: 0; 
+  width: 100%; 
+  z-index: 1001; 
+  padding: 1rem 1rem;
+}
+
+.container {
+  align-items: center;
+  padding: 0.5rem 1rem;
+  max-width: 2000px;
+  margin: 0 auto;
+}
+
+/* LOGO: Verde Medio/Musgo */
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #5F8356; /* Aplicado: Verde Medio */
+}
+
+.nav-links {
+  list-style: none;
+  display: none;
+  gap: 1.5rem;
+}
+
+/* NAV LINKS: Verde Medio/Musgo */
+.nav-links li a {
+  text-decoration: none;
+  color: #5F8356; /* Aplicado: Verde Medio */
+  font-weight: 600;
+  font-size: 1.1rem; 
+  transition: color 0.3s;
+}
+
+/* NAV HOVER: Naranja/Ocre */
+.nav-links li a:hover {
+  color: #CA752B; /* Aplicado: Naranja/Ocre */
+}
+
+/* Hero */
+.hero-full {
+  position: relative;
+  background-image: url('/img/hero3.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #000;
+}
+
+.hero-full .overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* RESTAURADO: Fondo blanco semitransparente original para el overlay del hero */
+  background-color: rgba(255, 255, 255, 0.85); 
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 1rem;
+  max-width: 90%; 
+}
+
+/* HERO H1: Verde Brillante/Lima */
+.hero-content h1 {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem; 
+  color: #9CCC3B; /* Aplicado: Verde Brillante/Lima */
+}
+
+.hero-content p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem; 
+  color: #333;
+}
+
+/* BOTÓN DE REGISTRO: Naranja/Ocre */
+#registerBtn {
+  background-color: #CA752B; /* Aplicado: Naranja/Ocre */
+  color: white;
+  border: none;
+  padding: 0.8rem 2rem;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block; 
+}
+
+#registerBtn:hover {
+  background-color: #E1CBA7; /* Aplicado: Beige/Arena */
+  color: #333; /* Cambiamos el texto a oscuro para el fondo claro */
+  transform: translateY(-2px);
+}
+
+.hero-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  /* RESTAURADO: Gradiente que se mezcla a blanco */
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, white 100%);
+  z-index: 2;
+}
+
+/*
+=====================================================
+AJUSTES PARA LA SECCIÓN "SOBRE NOSOTROS"
+=====================================================
+*/
+
+.container.my-5 { 
+  margin-top: 1rem !important;
+  margin-bottom: 1rem !important; 
+  padding-top: 2rem; 
+  padding-bottom: 2rem; 
+}
+
+.container .row:nth-child(1) {
+    text-align: center;
+    margin-bottom: 1rem; 
+}
+
+/* Título "Sobre Nosotros" - Verde Brillante/Lima */
+.container .row:nth-child(1) h2 {
+    font-size: 4.5rem; 
+    font-weight: 800;
+    color: #9CCC3B; /* Aplicado: Verde Brillante/Lima */
+    margin-bottom: 0; 
+    text-align: center;
+}
+
+.container .row:nth-child(1) hr {
+    display: none; 
+}
+
+/* Cita - Verde Medio/Musgo */
+.container .row:nth-child(2) p {
+    font-size: 2.2rem !important; 
+    font-weight: 600; 
+    color: #5F8356 !important; /* Aplicado: Verde Medio */
+    text-align: center !important; 
+    padding: 0 5rem; 
+    line-height: 1.3; 
+    max-width: 700px; 
+    margin-left: auto;
+    margin-right: auto; 
+}
+
+
+/* Títulos de Beneficios - Verde Medio/Musgo */
+.card-title {
+  color: #5F8356; /* Aplicado: Verde Medio */
+}
+
+/* Usuario/Perfil - Verde Medio/Musgo */
+.usuario-nombre {
+  text-decoration: none;
+  color: #5F8356; /* Aplicado: Verde Medio */
+  font-weight: 600;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+/* Usuario/Perfil Hover - Naranja/Ocre */
+.usuario-nombre:hover {
+  color: #CA752B; /* Aplicado: Naranja/Ocre */
+}
+
+/* Estilos para las tarjetas de beneficios */
+#beneficios-grid .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #9BB8AF; /* Agregamos un borde sutil con el Verde Grisáceo */
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#beneficios-grid .card:hover {
+  transform: translateY(-10px);
+  /* Sombra Naranja/Ocre al pasar el cursor */
+  box-shadow: 0 8px 20px rgba(202, 117, 43, 0.4); /* #CA752B con opacidad */
+}
+
+.card-img-top-custom {
+  height: 180px;
+  object-fit: contain;
+}
+
+
+/*MEDIA RESPONSIVIDAD - Sin cambios de color, solo estructura*/
+@media (min-width: 600px) {
+    .navbar {padding: 1rem 1.5rem;}
+    .container {padding: 0.75rem 2rem;}
+    .logo {font-size: 2.2rem;}
+    .nav-links {display: flex;}
+    .nav-links li a {font-size: 1.2rem;}
+    .hero-full {height: 600px;}
+    /* RESTAURADO: Overlay de hero en blanco semitransparente */
+    .hero-full .overlay {background-color: rgba(255, 255, 255, 0.75);} 
+    .hero-content {padding: 2rem;max-width: 800px;}
+    .hero-content h1 {font-size: 2.8rem;margin-bottom: 0.8rem;}
+    .hero-content p {font-size: 1.4rem;margin-bottom: 1.8rem;}
+    #registerBtn {padding: 1rem 2.5rem;font-size: 1.1rem;}
+    .hero-gradient {height: 80px;}
+    .container .row:nth-child(1) h2 {font-size: 3.8rem;}
+    .container .row:nth-child(2) p {font-size: 1.9rem !important;padding: 0 3rem;}
+    .beneficios-grid {grid-template-columns: repeat(2, 1fr);padding: 2rem 2rem;}
+    #beneficios-grid .card:hover {transform: scale(1.03);} 
+    .card-img-top-custom {height: 150px;}
+    .usuario-nombre {font-size: 1.2rem;}
+}
+
+@media (min-width: 1024px) {
+    .navbar {padding: 1rem 2rem;}
+    .container {padding: 0.5rem 1.5rem;}
+    .logo {font-size: 2.4rem;}
+    .nav-links li a {font-size: 1.3rem;}
+    .hero-full {height: 650px;}
+    .hero-content {padding: 1.5rem;max-width: 900px;}
+    .hero-content h1 {font-size: 3rem;margin-bottom: 0.8rem;}
+    .hero-content p {font-size: 1.5rem;margin-bottom: 2rem;}
+    #registerBtn {padding: 1rem 2.5rem;font-size: 1rem;}
+    .hero-gradient {height: 100px;}
+    .container .row:nth-child(1) h2 {font-size: 4.5rem;}
+    .container .row:nth-child(2) p {font-size: 1.9rem !important;}
+    .beneficios-grid {grid-template-columns: repeat(3, 1fr);padding: 2rem 1.5rem;}
+    .card-img-top-custom {height: 180px;}
+    .usuario-nombre {font-size: 1.3rem;}
+}
+
+@media (max-width: 599px) {
+    .container .row:nth-child(1) h2 {font-size: 3rem;}
+    .container .row:nth-child(2) p {font-size: 1.5rem !important;padding: 0 1rem;}
+    #beneficios-grid .card {margin-bottom: 1rem;}
+    .card-img-top-custom {height: 150px;}
+}

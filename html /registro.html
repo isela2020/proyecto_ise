@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Registro</title>
+  <link rel="stylesheet" href="/css/registro.css" />
+</head>
+<body>
+  <div class="background">
+    <div class="register-card">
+      <h2>Registro</h2>
+      <form id="registerForm">
+        <div class="input-group"><input type="text" id="nombre" placeholder="Nombre completo" required></div>
+        <div class="input-group"><input type="email" id="correo" placeholder="Correo electrónico" required></div>
+        <div class="input-group"><input type="password" id="contrasena" placeholder="Contraseña" required></div>
+        <div class="button-group">
+          <button type="submit" class="btn btn-register">Registrar</button>
+          <button type="button" class="btn btn-login" id="loginBtn">Inicio de sesión</button>
+          <button type="button" class="btn btn-cancel" id="cancelBtn">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-button" id="closeModal">&times;</span>
+      <p id="modalMessage"></p>
+    </div>
+  </div>
+
+  <script src="/js/registro.js"></script>
+</body>
+</html>

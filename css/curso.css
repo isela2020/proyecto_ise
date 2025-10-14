@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+/* Paleta de Colores Aplicada:
+   1. Verde Brillante/Lima: #9CCC3B
+   2. Verde Medio/Musgo: #5F8356
+   3. Verde Grisáceo/Pálido: #9BB8AF
+   4. Beige/Arena: #E1CBA7
+   5. Naranja/Ocre: #CA752B
+*/
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f9f9f9; 
+  color: #333;
+}
+
+/* Header/Menu */
+header {
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  padding: 1rem 2rem;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #5F8356; /* Aplicado: Verde Medio */
+  text-decoration: none;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+  font-size: 1.5rem;
+  color: #5F8356; /* Aplicado: Verde Medio */
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+}
+
+.nav-links li {
+  margin-left: 2rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #5F8356; /* Aplicado: Verde Medio */
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #CA752B; /* Aplicado: Naranja/Ocre para hover */
+}
+
+/* Container principal */
+.container {
+  max-width: 1200px;
+  margin: 120px auto 2rem;
+  padding: 0 2rem;
+}
+
+/* Hero section */
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #5F8356; /* Aplicado: Verde Medio */
+}
+
+.hero p {
+  color: #CA752B; /* Aplicado: Naranja/Ocre para el texto secundario */
+  margin-bottom: 1rem;
+}
+
+/* Búsqueda y Filtros */
+.search-bar, .tabs, .filter-bar {
+  margin: 1rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 0.5rem;
+  border: 1px solid #9BB8AF; /* Aplicado: Verde Grisáceo para bordes */
+  border-radius: 6px;
+}
+
+.search-bar button {
+  padding: 0.5rem 1rem;
+  background-color: #5F8356; /* Aplicado: Verde Medio (Botón primario) */
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #9CCC3B; /* Aplicado: Verde Brillante/Lima para hover */
+}
+
+.tabs button {
+  padding: 0.5rem 1rem;
+  /* Fondo suave con Verde Grisáceo o Beige */
+  background-color: #9BB8AF; 
+  color: #333; /* Texto oscuro para el fondo claro */
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tabs button:hover {
+  background-color: #E1CBA7; /* Aplicado: Beige/Arena para hover */
+  color: #5F8356; /* Verde Medio al hacer hover */
+}
+
+.filter-bar select {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #9BB8AF; /* Aplicado: Verde Grisáceo */
+}
+
+/* Grid de cursos */
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 1rem;
+}
+
+.card-content h3 {
+  color: #5F8356; /* Aplicado: Verde Medio */
+  margin-bottom: 0.5rem;
+}
+
+.card-footer {
+  padding: 1rem;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: space-between; /* Para separar los elementos */
+  align-items: center;
+  /* Fondo suave del footer de la tarjeta */
+  background: #f9f9f9; 
+  position: relative; /* Importante para posicionar el icono */
+}
+
+.card-footer button {
+  background-color: #CA752B; /* Aplicado: Naranja/Ocre (Botón de acción secundaria) */
+  color: white;
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card-footer button:hover {
+  background-color: #9CCC3B; /* Aplicado: Verde Brillante/Lima para hover */
+}
+
+/* Estilos para el icono del carrito */
+.add-to-cart {
+    font-size: 1.3rem; /* Tamaño del icono */
+    color: #5F8356; /* Color del Verde Medio de la paleta */
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.3s ease;
+    padding: 0.2rem; /* Pequeño padding para facilitar el click */
+}
+
+.add-to-cart:hover {
+    color: #CA752B; /* Naranja/Ocre al hacer hover */
+    transform: scale(1.1); /* Efecto de crecimiento al pasar el ratón */
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh - 70px);
+    background-color: #fff;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 2rem;
+    transition: left 0.3s ease;
+  }
+
+  .nav-links.active {
+    left: 0;
+  }
+
+  .nav-links li {
+    margin: 1.5rem 0;
+  }
+}

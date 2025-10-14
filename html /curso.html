@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuestros Cursos</title>
+  <link rel="stylesheet" href="/css/curso.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="inicio.html" class="logo">Inicio</a>
+      <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="registro.html">Registro</a></li>
+        <li><a href="login.html">Iniciar sesión</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- Cambios principales en el HTML -->
+<main class="container">
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Biología 1° de Secundaria</h1>
+      <p>Explora nuestros cursos de biología diseñados para estudiantes de primer grado de secundaria.</p>
+    </div>
+  </section>
+
+  <div class="search-bar">
+    <input type="text" id="searchInput" placeholder="Buscar cursos de biología..." />
+    <button onclick="buscarCursos()">Buscar</button>
+  </div>
+
+  <div class="tabs">
+    <button onclick="filtrarPorGrado('1')">1° de Secundaria</button>
+  </div>
+
+  <h2 id="curso-count">0 cursos disponibles</h2>
+  <div id="coursesContainer" class="course-grid"></div>
+</main>
+
+
+
+  <script src="/js/curso.js"></script>
+</body>
+</html>
